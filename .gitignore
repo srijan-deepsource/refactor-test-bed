@@ -5,3 +5,6 @@
 # Pycache and .pyc
 __pycache__/
 *.pyc
+
+# vscode dir
+.vscode/
