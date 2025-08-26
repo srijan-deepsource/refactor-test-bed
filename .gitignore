@@ -1,0 +1,7 @@
+# Virtualenvs
+.venv/
+.venv*/
+
+# Pycache and .pyc
+__pycache__/
+*.pyc
